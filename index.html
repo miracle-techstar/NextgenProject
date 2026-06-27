@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing & Plans Dashboard</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-gem"></i>
+            <h2>Vuexy</h2>
+        </div>
+
+        <ul>
+            <li><i class="fa-solid fa-house"></i> Dashboard</li>
+            <li><i class="fa-solid fa-file"></i> Front Pages</li>
+
+            <li class="title">Apps & Pages</li>
+
+            <li><i class="fa-solid fa-cart-shopping"></i> Ecommerce</li>
+            <li><i class="fa-solid fa-graduation-cap"></i> Academy</li>
+            <li><i class="fa-solid fa-truck"></i> Logistics</li>
+            <li><i class="fa-solid fa-envelope"></i> Email</li>
+            <li><i class="fa-solid fa-comments"></i> Chat</li>
+            <li><i class="fa-solid fa-calendar"></i> Calendar</li>
+            <li><i class="fa-solid fa-file-invoice"></i> Invoice</li>
+            <li><i class="fa-solid fa-user"></i> User</li>
+            <li><i class="fa-solid fa-lock"></i> Roles & Permissions</li>
+
+            <li class="active">
+                <i class="fa-solid fa-gear"></i>
+                Account Settings
+            </li>
+
+            <li><i class="fa-solid fa-tag"></i> Pricing</li>
+            <li><i class="fa-solid fa-circle-question"></i> FAQ</li>
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <!-- Navbar -->
+        <header class="navbar">
+
+            <div class="search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input type="text"
+                       placeholder="Search">
+            </div>
+
+            <div class="nav-icons">
+                <i class="fa-solid fa-language"></i>
+                <i class="fa-regular fa-sun"></i>
+                <i class="fa-solid fa-bell"></i>
+
+                <img src="https://i.pravatar.cc/45"
+                     alt="Profile">
+            </div>
+
+        </header>
+
+        <!-- Tabs -->
+        <div class="tabs">
+
+            <button>Account</button>
+
+            <button>Security</button>
+
+            <button class="selected">
+                Billing & Plans
+            </button>
+
+            <button>Notifications</button>
+
+            <button>Connections</button>
+
+        </div>
+
+        <!-- Current Plan -->
+        <section class="plan-card">
+
+            <div class="left">
+
+                <h2>Current Plan</h2>
+
+                <p>Your Current Plan is Basic</p>
+
+                <small>A simple start for everyone</small>
+
+                <h3>Active until Dec 09, 2021</h3>
+
+                <p>
+                    We will send you a notification upon subscription expiration.
+                </p>
+
+                <h1>$199 <span>/ Month</span></h1>
+
+                <p>
+                    Standard plan for small to medium businesses
+                </p>
+
+                <div class="buttons">
+
+                    <button class="upgrade">
+                        Upgrade Plan
+                    </button>
+
+                    <button class="cancel">
+                        Cancel Subscription
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="right">
+
+                <div class="warning">
+
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    <div>
+
+                        <h3>We need your attention!</h3>
+
+                        <p>Your plan requires update.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="progress">
+
+                    <div class="bar">
+                        <div class="fill"></div>
+                    </div>
+
+                    <p>12 of 30 Days</p>
+
+                </div>
+
+                <small>
+                    18 days remaining until your plan requires update.
+                </small>
+
+            </div>
+
+        </section>
+
+        <!-- Payment Section -->
+        <section class="payment-section">
+
+            <!-- Left Side -->
+            <div class="payment-left">
+
+                <h2>Payment Methods</h2>
+
+                <div class="radio">
+
+                    <label>
+                        <input type="radio" checked>
+                        Credit/Debit Card
+                    </label>
+
+                    <label>
+                        <input type="radio">
+                        PayPal
+                    </label>
+
+                </div>
+
+                <form>
+
+                    <input type="text"
+                           placeholder="Card Number">
+
+                    <div class="three">
+
+                        <input type="text"
+                               placeholder="Name">
+
+                        <input type="text"
+                               placeholder="Expiry Date">
+
+                        <input type="text"
+                               placeholder="CVV">
+
+                    </div>
+
+                    <label class="save">
+
+                        <input type="checkbox">
+
+                        Save card for future billing
+
+                    </label>
+
+                    <div class="buttons">
+
+                        <button type="submit">
+                            Save Changes
+                        </button>
+
+                        <button type="reset">
+                            Cancel
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+            <!-- Right Side -->
+            <div class="payment-right">
+
+                <h2>My Cards</h2>
+
+                <div class="card">
+
+                    <div class="top">
+
+                        <h3>MasterCard</h3>
+
+                        <div>
+
+                            <button>Edit</button>
+
+                            <button>Delete</button>
+
+                        </div>
+
+                    </div>
+
+                    <h4>Tom McBride</h4>
+
+                    <p>**** **** **** 9856</p>
+
+                    <small>Card expires at 12/24</small>
+
+                </div>
+
+                <div class="card">
+
+                    <div class="top">
+
+                        <h3>Visa</h3>
+
+                        <div>
+
+                            <button>Edit</button>
+
+                            <button>Delete</button>
+
+                        </div>
+
+                    </div>
+
+                    <h4>Mildred Wagner</h4>
+
+                    <p>**** **** **** 5896</p>
+
+                    <small>Card expires at 10/27</small>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
